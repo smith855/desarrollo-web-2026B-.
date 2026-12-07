@@ -1,0 +1,32 @@
+[
+    {
+        "nombre": "Sombrero Pelo e' Guama",
+        "descripcion": "Sombrero tradicional llanero de alta calidad",
+        "precio": 150000,
+        "imagen": "img\/sombrero.jpg"
+    },
+    {
+        "nombre": "Liquiliqui Completo",
+        "descripcion": "Incluye chaqueta y pantalón en lino",
+        "precio": 280000,
+        "imagen": "img\/formal.jpg"
+    },
+    {
+        "nombre": "Cotizas de Cuero",
+        "descripcion": "Calzado cómodo para el trabajo o baile",
+        "precio": 60000,
+        "imagen": "img\/cotiza.jpg"
+    },
+    {
+        "nombre": "Cinturón Llanero",
+        "descripcion": "Cuero grabado a mano",
+        "precio": 45000,
+        "imagen": "img\/correa.jpg"
+    },
+    {
+        "nombre": "prueba",
+        "descripcion": "sedas",
+        "precio": 20000,
+        "imagen": "img\/sin-foto.svg"
+    }
+]

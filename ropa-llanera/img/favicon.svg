@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Ícono de la pestaña: sombrero llanero sencillo -->
+  <rect width="64" height="64" rx="12" fill="#7b2d26"/>
+  <ellipse cx="32" cy="42" rx="24" ry="6" fill="#e6b84c"/>
+  <path d="M20 41 Q22 20 32 20 Q42 20 44 41 Z" fill="#e6b84c"/>
+  <rect x="21" y="34" width="22" height="4" fill="#4a2c1a"/>
+</svg>
