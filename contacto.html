@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ropa Llanera - Contacto</title>
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+   
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+    <header>
+        <h1>Contacto</h1>
+        <nav aria-label="Menú principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="precios.php">Catálogo y Precios</a></li>
+                <li><a href="cotizador.html">Cotizador</a></li>
+                <li><a href="formulario.php">Hacer pedido</a></li>
+                <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+                <li><a href="panel.php">Panel</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <section>
+            <h2>Escríbenos</h2>
+
+         
+            <form action="contacto.php" method="post">
+                <div class="campo">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required
+                           minlength="3" maxlength="80" autocomplete="name">
+                </div>
+
+                <div class="campo">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" required
+                           maxlength="100" autocomplete="email">
+                </div>
+
+                <div class="campo">
+                    <label for="mensaje">Mensaje o consulta</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required
+                              minlength="10" maxlength="500"></textarea>
+                </div>
+
+                <button type="submit">Enviar consulta</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Visítanos</h2>
+            <address>
+                <p><strong>Dirección:</strong> Calle Principal Llanera, Yopal, Casanare</p>
+                
+                <p><strong>Teléfono:</strong> <a href="tel:+5732124127185">+57 32124127185</a></p>
+            </address>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ropa Llanera · Yopal, Casanare · Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

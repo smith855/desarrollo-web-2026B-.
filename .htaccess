@@ -1,0 +1,15 @@
+# ===========================================================================
+# Ropa Llanera · .htaccess · SEGURIDAD BÁSICA EN APACHE (XAMPP)
+#
+# usuarios.json, productos.json, pedidos.json y mensajes.json están en la
+# misma carpeta que las páginas. Sin esta regla, cualquiera podría abrir
+# http://localhost/ropa-llanera/pedidos.json y ver cédulas y celulares de
+# los clientes, o los hashes de las contraseñas.
+# ===========================================================================
+
+<FilesMatch "\.(json|ini|md)$">
+    Require all denied
+</FilesMatch>
+
+# No mostrar la lista de archivos si falta un index
+Options -Indexes

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Ropa Llanera - Cotizador de compra</title>
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+    <header>
+        <h1>Cotizador de Compra</h1>
+        <nav aria-label="Menú principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="precios.php">Catálogo y Precios</a></li>
+                <li><a href="cotizador.html" aria-current="page">Cotizador</a></li>
+                <li><a href="formulario.php">Hacer pedido</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="panel.php">Panel</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <section>
+            <h2>Calcula el valor de tu compra</h2>
+            <p class="ayuda">Escribe cuántas unidades quieres de cada producto. El total se actualiza solo.</p>
+
+          
+            <form id="form-cotizador" onsubmit="return false;">
+                <div class="campo">
+                    <label for="cantSombreros">Sombrero Pelo e' Guama ($150.000 COP)</label>
+                    <input type="number" id="cantSombreros" value="0" min="0" max="99" step="1">
+                </div>
+
+                <div class="campo">
+                    <label for="cantLiquiliqui">Liquiliqui Completo ($280.000 COP)</label>
+                    <input type="number" id="cantLiquiliqui" value="0" min="0" max="99" step="1">
+                </div>
+
+                <div class="campo">
+                    <label for="cantCotizas">Cotizas de Cuero ($60.000 COP)</label>
+                    <input type="number" id="cantCotizas" value="0" min="0" max="99" step="1">
+                </div>
+
+                <div class="campo">
+                    <label for="cantCinturones">Cinturón Llanero ($45.000 COP)</label>
+                    <input type="number" id="cantCinturones" value="0" min="0" max="99" step="1">
+                </div>
+            </form>
+
+           
+            <div class="resultados" aria-live="polite">
+                <p>Total de prendas: <output id="out-prendas">0</output></p>
+                <p>Total a pagar: <output id="out-total">$ 0</output></p>
+            </div>
+
+            <p><a href="formulario.php">¿Listo? Haz tu pedido aquí &rarr;</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ropa Llanera · Yopal, Casanare · Todos los derechos reservados.</p>
+    </footer>
+
+    
+    <script src="js/cotizador.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+[
+    {
+        "usuario": "admin",
+        "nombre": "Deiner",
+        "rol": "administrador",
+        "clave": "$2y$10$h\/clK9tse9dsE1qt.Oerke71F9ZiacM5m8V8DLmHsTJDkuJVN2eBq"
+    },
+    {
+        "usuario": "tecnico",
+        "nombre": "Samy",
+        "rol": "tecnico",
+        "clave": "$2y$10$hbeJ456BycJ4VAlNiyyRQOy6mCsLzsovqiCC1sVMmeJAkNzTeMwEK"
+    }
+]
